@@ -1,0 +1,282 @@
+/* --- Variables & Reset --- */
+:root {
+    --aws-dark: #232f3e;
+    --aws-orange: #ff9900;
+    --aws-light: #f2f3f3;
+    --white: #ffffff;
+    --text-color: #16191f;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--aws-light);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background: var(--aws-dark);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--aws-orange);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+    transition: var(--transition);
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    color: var(--aws-orange);
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(135deg, var(--aws-dark) 0%, #37475a 100%);
+    color: var(--white);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background-color: var(--aws-orange);
+    color: var(--aws-dark);
+}
+
+.btn-primary:hover {
+    background-color: #e68a00;
+    transform: translateY(-2px);
+}
+
+/* --- Page Header (Services/Arch) --- */
+.page-header {
+    background: var(--white);
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* --- Grid & Cards --- */
+.section-title {
+    text-align: center;
+    margin: 50px 0 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    font-weight: bold;
+    color: white;
+}
+
+.icon.orange { background: var(--aws-orange); }
+.icon.blue { background: #0073bb; }
+
+/* --- Services Detail --- */
+.services-detail {
+    padding: 50px 0;
+}
+
+.detail-card {
+    background: var(--white);
+    margin-bottom: 2rem;
+    padding: 40px;
+    border-left: 5px solid var(--aws-orange);
+    border-radius: 4px;
+}
+
+.use-case {
+    margin-top: 1rem;
+    padding: 10px;
+    background: #f9f9f9;
+    font-style: italic;
+}
+
+/* --- Architecture Flow --- */
+
+.arch-flow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+    overflow-x: auto;
+}
+
+.flow-step {
+    text-align: center;
+    flex: 1;
+    min-width: 120px;
+}
+
+.step-icon {
+    background: var(--aws-dark);
+    color: var(--aws-orange);
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 10px;
+    margin: 0 auto 10px;
+    font-weight: bold;
+}
+
+.arrow {
+    font-size: 1.5rem;
+    color: #ccc;
+}
+
+.arch-explanation {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 50px;
+}
+
+/* --- About --- */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-card {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.badge {
+    display: inline-block;
+    background: #e1e4e8;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin: 10px 5px 0 0;
+    font-size: 0.8rem;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--aws-dark);
+    color: var(--white);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* --- Mobile Menu --- */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: var(--white);
+    transition: var(--transition);
+}
+
+@media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background: var(--aws-dark);
+        padding: 20px;
+    }
+    .nav-links.active { display: flex; }
+    .nav-links li { margin: 10px 0; }
+    .hero h1 { font-size: 2rem; }
+    .arch-flow { flex-direction: column; }
+    .arrow { transform: rotate(90deg); margin: 10px 0; }
+}

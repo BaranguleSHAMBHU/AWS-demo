@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture | AWS Cloud Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AWS<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="architecture.html" class="active">Architecture</a></li>
+                <li><a href="about.html">About Me</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Serverless Web Architecture</h1>
+            <p>Understanding how AWS services connect to build a modern, scalable application.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="arch-flow">
+            <div class="flow-step">
+                <div class="step-icon">User</div>
+                <h4>Client</h4>
+                <p>User accesses the website via a browser.</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="flow-step">
+                <div class="step-icon">S3</div>
+                <h4>Amazon S3</h4>
+                <p>Hosts static files (HTML, CSS, JS).</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="flow-step">
+                <div class="step-icon">CF</div>
+                <h4>CloudFront</h4>
+                <p>Content Delivery Network (CDN) for fast delivery.</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="flow-step">
+                <div class="step-icon">API</div>
+                <h4>API Gateway</h4>
+                <p>The door to your backend logic.</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="flow-step">
+                <div class="step-icon">λ</div>
+                <h4>AWS Lambda</h4>
+                <p>Triggers code to process the request.</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="flow-step">
+                <div class="step-icon">DB</div>
+                <h4>Database</h4>
+                <p>Stores and retrieves persistent data.</p>
+            </div>
+        </div>
+
+        <div class="arch-explanation">
+            <h3>How it works</h3>
+            <p>In this modern serverless flow, the <strong>Client</strong> requests the site through <strong>CloudFront</strong>, which serves files from <strong>S3</strong>. Dynamic requests are sent to the <strong>API Gateway</strong>, which triggers <strong>Lambda</strong> functions to interact with the <strong>Database</strong> (like DynamoDB or RDS). This eliminates the need to manage physical servers.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AWS Cloud Learning Hub. For Educational Purposes.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
